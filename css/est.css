@@ -1,0 +1,143 @@
+*{
+  padding: 30px;
+  margin: 2px;  
+}
+body{
+    background-color: red;
+}
+.padre{
+    background-color: yellow;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-areas: "c1 c1 c1"
+    "c2 c3 c4"
+    "c5 c5 c6"
+    "c5 c5 c7"
+    "c5 c5 c8"
+    "c9 c10 c11"
+    "c9 c12 c11";
+}
+.c1{
+    background-color: dodgerblue;
+    grid-area: c1;
+}
+.c2{
+    background-color: dodgerblue;
+    grid-area: c2;
+}
+.c3{
+    background-color: dodgerblue;
+    grid-area: c3;
+}
+.c4{
+    background-color: dodgerblue;
+    grid-area: c4;
+}
+.c5{
+    background-color: dodgerblue;
+    grid-area: c5;
+    display: grid;
+    grid-template-areas: "c13"
+    "c14";
+    justify-items: center;
+    align-items: center;
+}
+.c6{
+    background-color: dodgerblue;
+    grid-area: c6;
+}
+.c7{
+    background-color: dodgerblue;
+    grid-area: c7;
+}
+.c8{
+    background-color: dodgerblue;
+    grid-area: c8;
+}
+.c9{
+    background-color: dodgerblue;
+    grid-area: c9;
+}
+.c10{
+    background-color: dodgerblue;
+    grid-area: c10;
+}
+.c11{
+    background-color: dodgerblue;
+    grid-area: c11;
+}
+.c12{
+    background-color: dodgerblue;
+    grid-area: c12;
+}
+.c13{
+    background-color: hotpink;
+    grid-area: c13;
+    display: grid;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    position: relative;
+
+    grid-template-areas: 
+    "c15 . c16"
+    ". c17 .";
+
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+    justify-items: center;
+    align-items: center;
+}
+.c14{
+    background-color: hotpink;
+    grid-area: c14;
+    height: 100px;
+    width: 100px;
+    border-radius: 500px;
+}
+.c15{
+    background-color: white;
+    grid-area: c15;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    padding: 0;
+}
+.c16{
+    background-color: white;
+    grid-area: c16;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    padding: 0;
+}
+.c17{
+    background-color: white;
+    grid-area: c17;
+    height: 20px;
+    width: 30px;
+    border-radius: 50%;
+    padding: 0;
+}
+.c18{
+    background-color: black;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    position: absolute;
+    top: -5px;
+    left: -10px;
+    padding: 0;
+}
+
+.c19{
+    background-color: black;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    padding: 0;
+}
